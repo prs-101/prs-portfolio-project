@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Prashanth S</title>
+  </head>
+  <body>
+
+    <header>
+      <div class="container">
+        <h1>Prashanth S</h1>
+        <p class="tagline">Engineering student at VIT. I build things with sensors, ML and web. Let's collab!</p>
+        <div class="hero-buttons">
+          <a href="#contact-me" class="btn btn-primary">Get in touch</a>
+          <a href="#projects" class="btn btn-outline">View Projects</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+
+      <nav>
+        <div class="container nav-inner">
+          <a href="#" class="logo">Portfolio</a>
+
+          <ul>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact-me">Contact Me</a></li>
+            <li><a href="#admin-login" onclick="showAdminLogin()">Admin Login</a></li>
+          </ul>
+          <button class="toggle" id="toggle-theme">Toggle Theme</button>
+        </div>
+      </nav>
+
+      <section id="education" class="section-blocks">
+        <div class="container">
+
+          <div class="section-heading">
+            <h2>Education</h2>
+          </div>
+
+          <div class="section-list">
+            <div class="section-item">
+              <h3>B.Tech in Mechatronics and Automation</h3>
+              <p class="item-place">VIT Chennai</p>
+              <p class="item-year">2029</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="projects" class="section-blocks">
+        <div class="container">
+
+          <div class="section-heading">
+            <h2>Projects</h2>
+          </div>
+
+          <div class="section-list">
+            <div class="section-item">
+              <h3>Road Damage Detection</h3>
+              <p class="item-place">Team project that detects potholes using an ESP32. I handled the software: Flask server, SQLite database and map dashboard.</p>
+            </div>
+
+            <div class="section-item">
+              <h3>AQI Forecasting</h3>
+              <p class="item-place">Machine learning model that predicts a city's air quality for the next 7 days.</p>
+            </div>
+
+            <div class="section-item">
+              <h3>Campus Lost &amp; Found</h3>
+              <p class="item-place">Web app on AWS that matches lost and found reports using machine learning.</p>
+            </div>
+
+            <div class="section-item">
+              <h3>Smart Assistive Navigation Cane</h3>
+              <p class="item-place">Arduino cane with ultrasonic and IR sensors that warns visually impaired users about obstacles.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="skills" class="section-blocks">
+        <div class="container">
+
+          <div class="section-heading">
+            <h2>Skills</h2>
+          </div>
+
+          <div class="section-list">
+            <div class="section-item">
+              <h3>Python, Flask, SQLite</h3>
+            </div>
+            <div class="section-item">
+              <h3>Machine Learning</h3>
+            </div>
+            <div class="section-item">
+              <h3>Arduino, ESP32</h3>
+            </div>
+            <div class="section-item">
+              <h3>HTML, CSS, JavaScript</h3>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="contact-me" class="section-blocks">
+        <div class="container">
+
+          <div class="section-heading">
+            <h2>Contact Me</h2>
+          </div>
+
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="name_input">Name:</label>
+              <input id="name_input" type="text" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email_input">Email:</label>
+              <input id="email_input" type="email" placeholder="example@email.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="msg_input">Message:</label>
+              <textarea id="msg_input" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send</button>
+          </form>
+
+        </div>
+      </section>
+
+      <section id="admin-login" class="section-blocks">
+        <div class="container">
+
+          <div class="section-heading">
+            <h2>Admin Login</h2>
+          </div>
+
+          <form id="admin-form">
+            <div class="form-group">
+              <label for="input_username">Username:</label>
+              <input type="text" id="input_username" required>
+            </div>
+
+            <div class="form-group">
+              <label for="input_password">Password:</label>
+              <input type="password" id="input_password" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Submit</button>
+          </form>
+
+        </div>
+      </section>
+
+      <section id="user-responses" class="section-blocks">
+        <div class="container">
+
+          <div class="section-heading">
+            <h2>User Responses</h2>
+          </div>
+
+          <div id="user-messages">
+
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
